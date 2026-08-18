@@ -1,0 +1,65 @@
+body{
+    background-color: #fce4ec;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.form-container{
+    background-color: #fce4ec;
+    border: 1px solid #d7ccc8;
+    width: 600px;
+    padding: 20px;
+}
+h2{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+}
+.form-row{
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+.form-row label{
+    width: 150px;
+    font-weight: normal;
+}
+.form-row input[type="text"],
+.form-row input[type="password"],
+.form-row input[type="email"],
+.form-row select,
+.form-row textarea{
+    padding: 5px;
+    border: 1px solid #999;
+    background-color: #fff;
+}
+.input-text{
+    width: 30px;
+}
+.name-fields input{
+    width: 140px;
+}
+.dob-fields input{
+    width: 40px;
+    text-align: center;
+}
+.mobile-fields input{
+    width: 40px;
+    text-align: center;
+}
+.mobile-fields[type="text"]{
+    width: 242px;
+}
+.register-btn{
+    text-align: center;
+    margin-top: 20px;
+}
+.register-btn button{
+    padding: 5px 20px;
+    background-color: #e0e0e0;
+    border: 1px solid #999;
+    cursor: pointer;
+}

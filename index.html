@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form id="regForm">
+    <div class="form-container">
+        <h2>Student Registration Form</h2>
+
+        <!-- Roll No -->
+        <div class="form-row">
+            <label for="rollno">ROLLNO:</label>
+            <input type="text" id="rollno">
+        </div>
+
+        <!-- Student Name -->
+        <div class="form-row name-fields">
+            <label for="name">STUDENT NAME:</label>
+            <input type="text" id="name" placeholder="FIRST NAME">
+            <input type="text" placeholder="LAST NAME">
+        </div>
+
+        <!-- Father's Name -->
+        <div class="form-row">
+            <label for="fn">FATHER'NAME:</label>
+            <input type="text" id="fn">
+        </div>
+
+        <!-- Date of Birth -->
+        <div class="form-row dob-fields">
+            <label for="dob">DATE OF BIRTH:</label>
+            <input type="text" placeholder="DAY"> - 
+            <input type="text" placeholder="month"> - 
+            <input type="text" placeholder="year">
+        </div>
+
+        <!-- Mobile Number -->
+        <div class="form-row mobile-fields">
+            <label for="mobile">MOBILE NUMBER:</label>
+            <select id="mobile">
+                <option>---choose---</option>
+                <option>+91</option>
+                <option>+92</option>
+            </select> - 
+            <input type="text">
+        </div>
+
+        <!-- Password -->
+        <div class="form-row">
+            <label for="password">PASSWORD:</label>
+            <input type="password" id="password">
+        </div>
+
+        <!-- Gender -->
+        <div class="form-row">
+            <label>GENDER:</label>
+            <label><input type="radio" name="gender"> male</label>
+            <label><input type="radio" name="gender"> female</label>
+            <label><input type="radio" name="gender"> other</label>
+        </div>
+
+        <!-- Department -->
+        <div class="form-row">
+            <label>DEPARTMENT:</label>
+            <label><input type="checkbox"> Cse</label>
+            <label><input type="checkbox"> It</label>
+            <label><input type="checkbox"> Ece</label>
+            <label><input type="checkbox"> Civil</label>
+            <label><input type="checkbox"> Mech</label>
+        </div>
+
+        <!-- Course -->
+        <div class="form-row">
+            <label for="course">COURSE:</label>
+            <select id="course">
+                <option>-------------------------SELECT CURRENT COURSE'S-------------------------</option>
+                <option>M.TECH</option>
+                <option>B.TECH</option>
+                <option>BCA</option>
+                <option>MCA</option>
+            </select>
+        </div>
+
+        <!-- City -->
+        <div class="form-row">
+            <label for="city">CITY:</label>
+            <input type="text" id="city">
+        </div>
+
+        <!-- Address -->
+        <div class="form-row">
+            <label for="address">ADDRESS:</label>
+            <textarea id="address" rows="4" style="width:308px; resize:none;"></textarea>
+        </div>
+
+        <!-- Register Button -->
+        <div class="register-btn">
+            <button type="submit">Register</button>
+        </div>
+
+    </div>
+</form>
+
+<script src="java.js"></script>
+</body>
+</html>
